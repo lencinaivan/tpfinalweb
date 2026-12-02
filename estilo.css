@@ -1,0 +1,115 @@
+/* colores del juego */
+:root {
+  --fondo: #0e1a1f;
+  --caja: #16262d;
+  --ambar: #e8a33d;
+  --rojo: #b3262e;
+}
+
+body {
+  background-color: var(--fondo);
+  color: #ece8e1;
+}
+
+/* la misma tipografía que usamos en el juego */
+h1, h2, h3, .navbar-brand {
+  font-family: 'Rye', serif;
+  font-weight: normal;
+}
+
+h2 {
+  color: var(--ambar);
+  border-bottom: 2px solid var(--rojo);
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/* menú */
+.navbar {
+  background-color: #070d10;
+  border-bottom: 3px solid var(--ambar);
+}
+
+.navbar-brand {
+  color: var(--ambar);
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--ambar);
+}
+
+/* portada del inicio */
+.portada {
+  text-align: center;
+  padding: 120px 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(14, 26, 31, 0.95)), url('img/menuinicial.png') center / cover;
+}
+
+.portada h1 {
+  font-size: 4rem;
+}
+
+#frase {
+  min-height: 1.5rem;
+  font-style: italic;
+}
+
+/* título de las otras páginas */
+.titulo-pagina {
+  text-align: center;
+  padding: 50px 0 30px;
+  background-color: var(--caja);
+  border-bottom: 1px solid #2b4049;
+}
+
+/* cajas de texto */
+.caja {
+  background-color: var(--caja);
+  border: 1px solid #2b4049;
+  border-left: 5px solid var(--ambar);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.caja:hover {
+  border-left-color: var(--rojo);
+}
+
+.caja h3 {
+  font-size: 1.3rem;
+  color: var(--ambar);
+}
+
+/* el juego */
+.juego {
+  width: 100%;
+  max-width: 820px;
+  height: 480px;
+  border: 3px solid var(--ambar);
+  background-color: #000;
+}
+
+footer {
+  background-color: #070d10;
+  border-top: 3px solid var(--ambar);
+  padding: 20px 0;
+  margin-top: 40px;
+  text-align: center;
+  color: #a9b4b8;
+}
+
+/* pantallas chicas */
+@media (max-width: 768px) {
+  .portada {
+    padding: 70px 0;
+  }
+
+  .portada h1 {
+    font-size: 2.5rem;
+  }
+
+  .juego {
+    height: 300px;
+  }
+}
